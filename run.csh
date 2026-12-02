@@ -1,6 +1,6 @@
 #!/bin/csh
 #
-fpm run --target statistical_spe  --  6 3 100000 >& out.log
+fpm run --target statistical_spe  --  6 3 100000  "Data/channel_energies.dat" "Data/spe_energy.dat" "Data/CI.dat" >& out.log
 #
 foreach file ( `ls -1 Out` )
     echo "Differences for ${file}"
